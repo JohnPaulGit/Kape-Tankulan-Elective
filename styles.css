@@ -1,39 +1,45 @@
 body {
-  background-color: rgb(245, 176, 85);
+  margin: 0;
+  padding: 16px;
+  background-color: #1b1714;
+  color: #f2e8dd;
 }
+
 img {
   width: 300px;
-  height: 200px;
+  max-width: 100%;
+  height: auto;
 }
 
 a {
+  display: inline-block;
   text-decoration: none;
-  color: rgb(12, 12, 12);
+  color: #21170f;
   font-size: 20px;
-  background-color: rgb(252, 170, 62);
+  background-color: #c98750;
   border-radius: 10px;
-  padding: 5px;
+  padding: 8px;
   font-family: Georgia, "Times New Roman", Times, serif;
 }
 
 p {
-  color: rgb(88, 53, 0);
+  color: #d7c6b5;
   text-align: center;
   font-family: Georgia, "Times New Roman", Times, serif;
 }
 
 .tagline {
-  color: rgb(57, 88, 0);
+  color: #e7d8c8;
   font-family: Georgia, "Times New Roman", Times, serif;
   font-size: 20px;
-  margin-bottom: 200px;
+  margin-bottom: 48px;
   text-align: center;
 }
 .note {
-  color: rgb(68, 97, 0);
+  color: #e7d8c8;
   font-family: Georgia, "Times New Roman", Times, serif;
   font-size: 20px;
-  margin-bottom: 50px;
+  margin-bottom: 32px;
   text-align: center;
 }
 
@@ -41,12 +47,13 @@ h1,
 h2,
 h3 {
   font-family: Georgia, "Times New Roman", Times, serif;
-  color: rgb(88, 53, 0);
+  color: #f2d5b6;
   text-align: center;
-  margin: 50px;
-  background-color: rgb(252, 170, 62);
+  margin: 32px auto;
+  max-width: 900px;
+  background-color: #2b231d;
   border-radius: 10px;
-  padding: 20px;
+  padding: 16px;
 }
 
 li {
@@ -58,9 +65,10 @@ li {
   display: flex;
   flex-direction: row;
   justify-content: center;
-  border: 10px solid rgb(116, 85, 0);
-  margin:100px;
-  padding: 50px;
+  border: 5px solid #855b3b;
+  max-width: 800px;
+  margin: 48px auto;
+  padding: 24px;
 }
 .bestseller-image {
   display: flex;
@@ -70,12 +78,14 @@ li {
 
 .imglink {
   font-size: 15px;
-  color: rgb(88, 53, 0);
+  color: #e0aa78;
+  background: none;
+  padding: 0;
 }
 
 .tip {
   font-size: 25px;
-  margin-bottom: 50px;
+  margin-bottom: 32px;
   justify-content: center;
   text-align: center;
 }
@@ -95,8 +105,41 @@ ul {
   list-style-position: inside;
 }
 
-.nav{
-    display: flex;
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav iframe {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  h1,
+  h2,
+  h3 {
+    margin: 20px auto;
+    padding: 14px 10px;
+  }
+
+  #best-seller {
     flex-direction: column;
-    align-items: center;
+    margin: 24px auto;
+    padding: 16px;
+  }
+
+  li {
+    font-size: 18px;
+  }
+
+  .tip,
+  .note {
+    font-size: 18px;
+  }
 }
