@@ -3,82 +3,119 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse coffee drinks and freshly baked pastries at Kape Tankulan."
+    />
     <link rel="stylesheet" href="../styles.css" />
-    <title>Menu</title>
+    <title>Our Menu | Kape Tankulan</title>
   </head>
   <body>
-    <h1>Menu</h1>
-    <p class="note">
-      Welcome to <strong>Kape Tankulan!</strong> Here is our menu! We have a <em>variety</em> of delicious
-      beverages and pastries to satisfy your taste buds.
-    </p>
-    <h2>Best Selling</h2>
-    <h4 id="best-seller">Espresso</h4>
-    <div class="bestseller-image">
-      <img
-        src="../images/espresso.jpg"
-        alt="Coffee with milk being poured into a cup"
-      />
-    </div>
-     <p>Photo by: <a class="imglink" href="https://cdn.pixabay.com/photo/2014/12/11/02/57/coffee-563800_1280.jpg" target="_blank" rel="noopener noreferrer">shixugang</a></p>
-    <p>
-      Espresso is a strong, concentrated coffee beverage made by forcing steam
-      through ground coffee beans. It is the base for many other coffee drinks
-      and is known for its rich flavor and aroma.
-    </p>
-    <h2>Drinks</h2>
-    <p class="tip"><em>Our drinks offer a variety of flavors and options to suit your taste preferences.
-        That will not only help you stay energized but also provide a delightful experience for your taste buds.
-    </em></p>
-    <ul>
-      <li>Espresso
-      <p>
-        Espresso is a strong, concentrated coffee beverage made by forcing steam
-        through ground coffee beans.
-      </p></li>
-      <li>Cold Brew
-      <p>
-        Cold brew is a coffee brewing method that involves steeping coarsely
-        ground coffee beans in cold water for an extended period of time,
-        usually 12 to 24 hours.
-      </p></li>
-      <li>Macchiatos
-      <p>
-        Macchiatos are espresso-based drinks that are typically made with a shot
-        of espresso and a small amount of milk, often frothed or steamed.
-      </p></li>
-      <li>Latte
-      <p>
-        Lattes are espresso-based drinks that are made with a shot of espresso
-        and steamed milk, often topped with a small amount of foam.
-      </p></li>
-      <li>Americano
-      <p>
-        Americanos are espresso-based drinks that are made by diluting a shot of
-        espresso with hot water, resulting in a milder flavor and a larger
-        volume of liquid.
-      </p></li>
-    </ul>
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="Kape Tankulan home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Kape Tankulan</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="menu.html" aria-current="page">Menu</a>
+        <a href="order.html">Visit us</a>
+        <a class="button button-small" href="order.html">Plan your visit</a>
+      </nav>
+    </header>
 
-    <h2>Pastries</h2>
-    <p class="tip"><em>Our Pastries offer a variety of texture and flavors to suit your taste preferences.
-        That will not only help you stay full but also provide a delightful experience for your taste buds.
-    </em></p>
-    <ul>
-      <li>Croissants
-      <p><strong>80 pesos</strong></p></li>
-      <li>Muffins
-      <p><strong>60 pesos</strong></p></li>
-      <li>Scones
-      <p><strong>50 pesos</strong></p></li>
-      <li>Macarons
-      <p><strong>100 pesos</strong></p></li>
-      <li>Cake
-      <p><strong>150 pesos</strong></p></li>
-    </ul>
-    <div class="nav">
-      <a href="order.html">Order Here</a>
-      <a href="../index.html">Home</a>
-    </div>
+    <main>
+      <section class="page-intro">
+        <p class="eyebrow">Good things, freshly made</p>
+        <h1>A menu for your moment.</h1>
+        <p>
+          Find your new favorite, from rich espresso to a sweet little treat.
+        </p>
+      </section>
+
+      <section class="featured section-shell" aria-labelledby="featured-title">
+        <div class="featured-image">
+          <img
+            src="../images/espresso.jpg"
+            alt="Milk being poured into a rich cup of coffee"
+            loading="lazy"
+          />
+          <span class="image-label">A house favorite</span>
+        </div>
+        <div class="featured-copy">
+          <p class="eyebrow">The coffee classic</p>
+          <h2 id="featured-title">Espresso</h2>
+          <p>
+            Rich, concentrated coffee with a deep aroma and a smooth finish.
+            Enjoy it on its own or as the base for your favorite espresso drink.
+          </p>
+          <a class="text-link" href="#drinks">Explore all drinks <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="menu-section section-shell" id="drinks">
+        <div class="section-heading">
+          <p class="eyebrow">A little pick-me-up</p>
+          <h2>Coffee &amp; drinks</h2>
+          <p>Made for slow mornings, afternoon breaks, and everything between.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <span class="menu-number">01</span>
+            <h3>Espresso</h3>
+            <p>A bold, concentrated shot with a rich aroma.</p>
+          </article>
+          <article class="menu-card">
+            <span class="menu-number">02</span>
+            <h3>Cold Brew</h3>
+            <p>Slow-steeped coffee with a smooth, mellow flavor.</p>
+          </article>
+          <article class="menu-card">
+            <span class="menu-number">03</span>
+            <h3>Macchiato</h3>
+            <p>Espresso finished with a touch of steamed milk.</p>
+          </article>
+          <article class="menu-card">
+            <span class="menu-number">04</span>
+            <h3>Latte</h3>
+            <p>Espresso and steamed milk topped with a soft layer of foam.</p>
+          </article>
+          <article class="menu-card">
+            <span class="menu-number">05</span>
+            <h3>Americano</h3>
+            <p>Espresso softened with hot water for a longer sip.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section pastry-section section-shell" id="pastries">
+        <div class="section-heading">
+          <p class="eyebrow">Something to savor</p>
+          <h2>Fresh pastries</h2>
+          <p>Pair your drink with a freshly baked treat.</p>
+        </div>
+        <div class="pastry-list">
+          <div class="pastry-item"><h3>Croissant</h3><span>₱80</span></div>
+          <div class="pastry-item"><h3>Muffin</h3><span>₱60</span></div>
+          <div class="pastry-item"><h3>Scone</h3><span>₱50</span></div>
+          <div class="pastry-item"><h3>Macarons</h3><span>₱100</span></div>
+          <div class="pastry-item"><h3>Cake</h3><span>₱150</span></div>
+        </div>
+        <p class="menu-note">Ask us in store about today’s available flavors.</p>
+      </section>
+
+      <section class="visit-cta">
+        <p class="eyebrow">We’ll save you a seat</p>
+        <h2>Your next coffee break is waiting.</h2>
+        <a class="button button-light" href="order.html">Plan your visit</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Kape Tankulan</span>
+      </a>
+      <p>Made for good coffee and unhurried moments.</p>
+    </footer>
   </body>
 </html>

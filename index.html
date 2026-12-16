@@ -3,23 +3,72 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover handcrafted coffee and freshly baked pastries at Kape Tankulan."
+    />
     <link rel="stylesheet" href="styles.css" />
-    <title>Kape Tankulan Cedenio</title>
+    <title>Kape Tankulan | Coffee, made with care</title>
   </head>
   <body>
-    <h1>Welcome to Kape Tankulan!</h1>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Kape Tankulan home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Kape Tankulan</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="pages/menu.html">Menu</a>
+        <a href="pages/order.html">Visit us</a>
+        <a class="button button-small" href="pages/menu.html">Explore the menu</a>
+      </nav>
+    </header>
 
-    <p class="tagline">
-      Enjoy the <strong>best</strong> coffee in town! Here in Kape Tankulan, we
-      serve the finest <em>aromatic</em> coffee sourced from local farms. We
-      take pride in our <strong>handcrafted</strong> beverages and freshly baked
-      goods.
-    </p>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A little pause in your day</p>
+          <h1>Good coffee.<br /><span>Good company.</span></h1>
+          <p class="hero-text">
+            Take a moment to slow down with handcrafted coffee and freshly
+            baked favorites at Kape Tankulan.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="pages/menu.html">Explore our menu</a>
+            <a class="text-link" href="pages/order.html">Find your way here <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hours"><span class="status-dot" aria-hidden="true"></span> Weekdays, 8:00 AM–6:00 PM</p>
+        </div>
+        <div class="hero-image-wrap">
+          <img
+            class="hero-image"
+            src="images/espresso.jpg"
+            alt="Freshly poured milk swirling into a cup of coffee"
+            fetchpriority="high"
+          />
+          <div class="image-caption">
+            <span class="caption-icon" aria-hidden="true">✳</span>
+            <span>Made fresh, enjoyed slowly</span>
+          </div>
+        </div>
+      </section>
 
-    <h2>View our offers here:</h2>
-    <div class="nav">
-      <a href="pages/menu.html">View Our Menu</a>
-      <a href="pages/order.html">Place an Order</a>
-    </div>
+      <section class="welcome section-shell">
+        <p class="eyebrow">Welcome to Kape Tankulan</p>
+        <h2>Your neighborhood coffee moment.</h2>
+        <p>
+          From a bold espresso to a flaky pastry, find something lovely to sip
+          and savor. We can’t wait to welcome you in.
+        </p>
+        <a class="text-link" href="pages/menu.html">See what’s brewing <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="index.html">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Kape Tankulan</span>
+      </a>
+      <p>Made for good coffee and unhurried moments.</p>
+    </footer>
   </body>
 </html>
